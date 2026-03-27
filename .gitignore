@@ -7,7 +7,6 @@
 /cover.out.tmp
 .env
 old_project
-README.md
 .golangci.yaml
 /docs/spec
 node_modules
